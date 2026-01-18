@@ -1,0 +1,24 @@
+{
+  "schemaVersion": 1,
+  "id": "renxin-management",
+  "version": "${version}",
+  "name": "荏心管控",
+  "description": "集白名单和登录功能为一体的服务器管理模组",
+  "authors": ["Renxin"],
+  "contact": {},
+  "license": "MIT",
+  "icon": "assets/renxin-management/icon.png",
+  "environment": "*",
+  "entrypoints": {
+    "main": [
+      "com.renxin.RenxinManagement"
+    ],
+    "client": ["com.renxin.RenxinManagementClient"]
+  },
+  "depends": {
+    "fabricloader": ">=0.18.4",
+    "fabric-api": "*",
+    "minecraft": "1.21.11",
+    "java": ">=21"
+  }
+}
